@@ -8,8 +8,13 @@ let mongo;
 const app = createApp();
 
 beforeAll(async () => {
-  mongo = await MongoMemoryServer.create();
-  await mongoose.connect(mongo.getUri());
+  // Set TEST_MONGODB_URI to run against a real MongoDB (e.g. in CI); otherwise an in-memory one is started.
+  if (process.env.TEST_MONGODB_URI) {
+    await mongoose.connect(process.env.TEST_MONGODB_URI);
+  } else {
+    mongo = await MongoMemoryServer.create();
+    await mongoose.connect(mongo.getUri());
+  }
 });
 
 afterEach(async () => {
@@ -17,8 +22,9 @@ afterEach(async () => {
 });
 
 afterAll(async () => {
+  await mongoose.connection.dropDatabase();
   await mongoose.disconnect();
-  await mongo.stop();
+  if (mongo) await mongo.stop();
 });
 
 describe('GET /api/health', () => {
