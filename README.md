@@ -7,6 +7,8 @@ A small MERN notes app plus a recorded walkthrough of adding a real feature with
 ## Demo
 ▶️ **Loom walkthrough:** _add link after recording_
 
+![The notes app](docs/app.png)
+
 ## What it shows
 - A `CLAUDE.md` that gives Claude the stack, folder map, commands and coding rules
 - Planning a feature before any code, split into **database → API → UI → tests**
@@ -15,13 +17,13 @@ A small MERN notes app plus a recorded walkthrough of adding a real feature with
 - A repeatable [5-step checklist](docs/CHECKLIST.md)
 
 ## The app
-Create, edit, pin, search and delete notes.
+Create, edit, pin, search and delete notes. Pinned notes sit in their own section, edits happen in place, a deleted note can be brought back from the toast, and the keyboard works throughout (`n` new note, `/` search, `Ctrl+Enter` save, `Esc` cancel). Loading, empty, no-results and error states are all designed, and the layout works down to phone width.
 
 | Layer | Tech |
 |---|---|
 | Database | MongoDB + Mongoose 8 (schema-level validation) |
 | API | Node 18+, Express 4, central error handler, `{error}` responses |
-| Client | React 18 + Vite 6, plain CSS |
+| Client | React 18 + Vite 6, plain CSS, self-hosted fonts (no UI library) |
 | Tests | Jest + Supertest + in-memory MongoDB |
 
 ```

@@ -20,7 +20,8 @@ server/tests/notes.test.js   API tests (in-memory MongoDB)
 client/src/api.js            the ONLY place that calls fetch
 client/src/App.jsx           state + data loading
 client/src/components/       NoteForm.jsx, NoteList.jsx (presentational)
-client/src/styles.css        all styles
+client/src/styles.css        all styles (design tokens at the top)
+client/public/fonts/         self-hosted Newsreader + Hanken Grotesk
 ```
 
 ## Commands
