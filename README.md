@@ -42,6 +42,7 @@ cd claude-code-mern-walkthrough
 cp .env.example .env          # edit MONGODB_URI if not using local Mongo
 npm install
 npm test                      # API tests use an in-memory MongoDB (downloads once)
+# or against a real MongoDB: TEST_MONGODB_URI=mongodb://127.0.0.1:27017/notes_test npm test
 npm run dev                   # API on :5000, app on http://localhost:5173
 ```
 
