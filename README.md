@@ -57,6 +57,8 @@ npm run dev                   # API on :5000, app on http://localhost:5173
 Errors are always `{ "error": "..." }` with status 400, 404 or 500.
 
 ## Results
+API test suite: **14/14 passing** (in-memory MongoDB on Windows, and against a MongoDB-compatible server in CI-style runs).
+
 _Fill in from the recording: time to ship the feature, number of Claude prompts, issues caught in review, tests added._
 
 | Metric | Value |
