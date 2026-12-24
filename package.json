@@ -1,0 +1,21 @@
+{
+  "name": "claude-code-mern-walkthrough",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Small MERN notes app used to demonstrate a disciplined Claude Code workflow (plan, build in layers, review, test, revert).",
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently -n api,web -c blue,green \"npm run dev -w server\" \"npm run dev -w client\"",
+    "test": "npm test -w server",
+    "build": "npm run build -w client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
