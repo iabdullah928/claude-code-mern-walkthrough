@@ -7,6 +7,8 @@ A small MERN notes app plus a recorded walkthrough of adding a real feature with
 ## Demo
 ▶️ **Loom walkthrough:** _add link after recording_
 
+🎬 **Demo video:** [docs/demo.mp4](docs/demo.mp4) · **Case study:** [CASE_STUDY.md](CASE_STUDY.md)
+
 ![The notes app](docs/app.png)
 
 ## What it shows
